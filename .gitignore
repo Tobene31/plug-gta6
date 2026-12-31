@@ -1,0 +1,23 @@
+# --- secrets: never commit ---
+plug_eleven.ini
+*.key
+*secret*
+
+# --- personal assets (bring your own) ---
+plug_bg_gloss.png
+plug_tyrone.png
+plug_lines/
+plug_voices/
+*.wav
+
+# --- player save data ---
+plug_phone_save.txt
+plug_save.txt
+
+# --- build output ---
+*.o
+*.obj
+build/out/
+Plug.asi
+!release/Plug.asi
+data.rpf/

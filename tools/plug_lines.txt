@@ -1,0 +1,66 @@
+# style|file id|what Plug shows|what the voice says (ElevenLabs v3 tags in [brackets])
+n|c0cb9c01|Ayy, over here!|[excited] Ayy, over here!
+n|6c0a4568|Hey boy! Over here.|[friendly] Hey boy! Over here.
+n|0e2ef1c6|Yo! This way, this way.|[calling out] Yo! This way, this way.
+n|14a31e8c|Ayy, that you? Come through.|[hopeful] Ayy, that you? Come through.
+n|70d0cb49|There he go. Over here, bro.|[relieved] There he go. Over here, bro.
+n|66ed6673|Psst. Yo. Right here.|[whispers] Psst. Yo. Right here.
+n|ad010b51|Finally! I been waiting on you.|[relieved] Finally! I been waiting on you.
+n|02b0b93e|Yo, over here. Don't be loud about it.|[low voice] Yo, over here. Don't be loud about it.
+n|30d3eab5|Wassup twin! Over here, over here.|[hype] Wassup twin! Over here, over here.
+n|e37f3f0f|Ayy plug! Pull up, pull up.|[excited] Ayy plug! Pull up, pull up.
+n|69205ad3|Yo, slide over here, I'm right here.|[calling out] Yo, slide over here, I'm right here.
+n|68c30d3a|Hey boy, you got my product?|[casual] Hey boy, you got my product?
+n|42368ac2|You got my stuff? Let me see it.|[curious] You got my stuff? Let me see it.
+n|da113886|That's you? You got the work?|[low voice] That's you? You got the work?
+n|09f5b433|What's good? You got that for me?|[friendly] What's good? You got that for me?
+n|3ccaebb9|Talk to me. You got it on you?|[low voice] Talk to me. You got it on you?
+n|75f076a8|Aight, let's do this quick. You got it?|[nervous] Aight, let's do this quick. You got it?
+n|d4c8c4db|My guy! Tell me you brought it.|[excited] My guy! Tell me you brought it.
+n|ed2c9af6|We good? Let me get that real quick.|[casual] We good? Let me get that real quick.
+n|31f08ca5|Wassup gang, you got that pack?|[casual] Wassup gang, you got that pack?
+n|0b8f9a4d|Say less. Run it, let me see the pack.|[eager] Say less. Run it, let me see the pack.
+n|a859b529|You got that gas or nah?|[low voice] You got that gas or nah?
+n|de801712|Yo, you gonna hand it over or what? I ain't got all day.|[impatient] Yo, you gonna hand it over or what? I ain't got all day.
+n|641df866|Bro, what you waiting on? Cops gonna roll by.|[nervous] Bro, what you waiting on? Cops gonna roll by.
+n|a1302592|Come on, man. Hand it over.|[sighs] Come on, man. Hand it over.
+n|3f901c19|You just gonna stand there? Let's go.|[annoyed] You just gonna stand there? Let's go.
+n|517bc588|That's good shit. I'll hit you back.|[satisfied] That's good shit. I'll hit you back.
+n|0dee88a6|Bet. You'll hear from me again.|[relaxed] Bet. You'll hear from me again.
+n|4b283ad9|Good looking out. I'll hit you back, for real.|[happy] Good looking out. I'll hit you back, for real.
+n|cd344f0c|Appreciate you. Same time next week.|[warm] Appreciate you. Same time next week.
+n|3618cfcb|Aight, we good. Stay safe out here.|[relaxed] Aight, we good. Stay safe out here.
+n|304fd25c|You a real one. I'm telling my people.|[happy] You a real one. I'm telling my people.
+n|0b559b8f|Pleasure doing business. Don't be a stranger.|[chuckles] Pleasure doing business. Don't be a stranger.
+n|6819ad11|Yeah, this smell right. I'll be back.|[impressed] Yeah, this smell right. I'll be back.
+n|6d43b6db|Ooh, that's gas. You the plug fr.|[impressed] Ooh, that's gas. You the plug, for real.
+n|2b42bfbc|Bet, bet. Say less. I'm locked in with you.|[happy] Bet, bet. Say less. I'm locked in with you.
+n|f97d1706|Facts. You ain't never steer me wrong.|[warm] Facts. You ain't never steer me wrong.
+n|67d58771|What the fuck? Wait... this shit is fake!|[confused] What the fuck? Wait... [angry] this shit is fake!
+n|400a0f37|Yo, what is this? This is baking soda, bro!|[annoyed] Yo, what is this? [angry] This is baking soda, bro!
+n|695af74b|Nah, nah. This is fake. You tried to play me?|[angry] Nah, nah. This is fake. You tried to play me?
+n|e2c4f749|Hold up. This ain't it. You stepped on this!|[suspicious] Hold up. [angry] This ain't it. You stepped on this!
+n|4d291468|Bro, you got me fucked up. This is garbage!|[furious] Bro, you got me fucked up. This is garbage!
+n|c84571cc|You really sold me fake shit? To my face?|[disbelief] You really sold me fake shit? [angry] To my face?
+s|0243e110|Look at this clown walking up like he runs shit.|[mocking] Look at this clown walking up like he runs shit.
+s|f2a4b649|Damn, they sent YOU? Man, fuck outta here.|[laughs] Damn, they sent YOU? [dismissive] Man, fuck outta here.
+s|dd728a67|Ayy, look at this motherfucker. Come here.|[menacing] Ayy, look at this motherfucker. Come here.
+s|0fed02e9|Yeah, keep walking. Real slow, big dog.|[menacing] Yeah, keep walking. Real slow, big dog.
+s|9e16d5d3|This the plug? Man, he look like a snack.|[mocking laugh] This the plug? Man, he look like a snack.
+s|678b8a9e|Ayy, pretty boy. Come closer.|[sinister] Ayy, pretty boy. Come closer.
+s|579719f0|Look at him. Walking in here all comfortable.|[snickers] Look at him. Walking in here all comfortable.
+s|712fe0fb|You lost, homie? Nah, you right where you need to be.|[mocking] You lost, homie? [menacing] Nah, you right where you need to be.
+s|ae4dabeb|Look at this lil' opp walking up on the block.|[mocking] Look at this lil' opp walking up on the block.
+s|89042207|Bro really pulled up by himself. That's crazy.|[laughs] Bro really pulled up by himself. That's crazy.
+s|7b1d9359|You slipping, twin. Real bad.|[menacing] You slipping, twin. Real bad.
+s|acc1408d|Nah, run that bag. Now!|[aggressive] Nah, run that bag. [shouting] Now!
+s|76cd8ad1|Surprise. Hand it over, slow.|[cold, threatening] Surprise. Hand it over, slow.
+s|ca37dcfd|You really thought I was paying? Give it up!|[laughs] You really thought I was paying? [shouting] Give it up!
+s|a98ffc59|Don't move! Drop the bag and back up!|[shouting] Don't move! Drop the bag and back up!
+s|d256687e|Free product today, homie. Hand it over!|[laughs] Free product today, homie. [aggressive] Hand it over!
+s|57984ed6|Run it! Everything, right now!|[shouting] Run it! Everything, right now!
+s|fa290fef|Try something stupid. I dare you.|[cold] Try something stupid. I dare you.
+s|1f4b9f8a|You got set up, dummy. Give it here!|[mocking] You got set up, dummy. [aggressive] Give it here!
+s|47e7fcdc|Up it! Up that pack, now!|[shouting] Up it! Up that pack, now!
+s|6f974554|This a lick, twin. Run that shit!|[aggressive] This a lick, twin. Run that shit!
+s|dfdc275a|Caught you lacking. Hand it over!|[laughs] Caught you lacking. [shouting] Hand it over!
