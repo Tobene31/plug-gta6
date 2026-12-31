@@ -25,7 +25,29 @@ in person. It runs as a [ViceHook](https://github.com/0x000NULL/vicehook) plugin
 - [ViceHook](https://github.com/0x000NULL/vicehook) **0.14+** and a loader that loads `.asi` plugins.
 - (Optional) An [ElevenLabs](https://elevenlabs.io) account if you want custom buyer voices.
 
+## Install (easiest — one click)
+
+For players who just want to use the mod:
+
+1. Download the release zip and **extract it**.
+2. Make sure you have, one time: **vicerpf (x64)** unzipped in your Downloads
+   ([vicerpf releases](https://github.com/0x000NULL/vicerpf/releases)) and **Python**
+   ([python.org](https://www.python.org/downloads/) — tick "Add Python to PATH").
+3. **Close GTA**, then double-click **`INSTALL-Plug.bat`**.
+
+It finds your game and your loader's `mods` folder, pulls the phone layouts from your own
+copy of the game, builds the Plug screen, and installs it along with `Plug.asi` and the
+default settings. `UNINSTALL-Plug.bat` removes it. If it can't find your game or mods folder
+it'll ask you to paste the path.
+
+> Why vicerpf + Python are needed: the phone screen is rebuilt from *your* game's files
+> (they're game-version-specific and belong to Rockstar, so they can't be shipped prebuilt).
+
 ## Install (prebuilt)
+
+For manual control, or if the installer can't run:
+
+
 
 1. Copy `release/Plug.asi` into your loader's `mods` folder (next to ViceHook).
 2. Build and install the phone UI once — see [`phone-ui/README.md`](phone-ui/README.md).
