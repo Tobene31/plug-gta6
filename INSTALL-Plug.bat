@@ -95,6 +95,8 @@ if not exist "%MODS%\vicerpf_mods.dll" "%V%" mod loader --yes --mods "%MODS%"
 echo [4/5] Installing the Plug driver and default settings...
 copy /y "%HERE%\release\Plug.asi" "%MODS%\Plug.asi" >nul || ( echo Could not copy Plug.asi. & pause & exit /b 1 )
 if not exist "%MODS%\plug_phone.ini" copy /y "%HERE%\config\plug_phone.ini" "%MODS%\plug_phone.ini" >nul
+if exist "%HERE%\plug_lines" ( echo   Adding NPC voices... & xcopy "%HERE%\plug_lines\*" "%MODS%\plug_lines\" /e /i /y /q >nul )
+if exist "%HERE%\plug_cash.wav" copy /y "%HERE%\plug_cash.wav" "%MODS%\plug_cash.wav" >nul
 
 echo [5/5] Done!
 echo(

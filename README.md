@@ -86,6 +86,9 @@ Advanced (optional) keys read by the driver include `far_chance`, `far_max_m`, a
 
 ## Voices (optional)
 
+> **The release download includes a full set of NPC voices, so it plays with voices out of the box.** The notes below are for building your own from source (which gives subtitles unless you add voices).
+
+
 Custom buyer voices use ElevenLabs. **Your API key is never part of this repo.**
 
 1. Copy `config/plug_eleven.example.ini` to `plug_eleven.ini` in your `mods` folder and fill in
